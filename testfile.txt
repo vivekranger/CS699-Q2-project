@@ -1,0 +1,1 @@
+This was supposed to be the text file of lecture 1 and i am using it for my git project now.
